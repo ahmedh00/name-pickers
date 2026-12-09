@@ -46,6 +46,7 @@ Then just double-click any `.html` file, or open it via `File > Open` in your br
 | `cluedo.html` | [Try it](https://ahmedh00.github.io/name-pickers/cluedo.html) | Inspired by Cluedo - PROD-01 is down and the Inspector clears suspects round the data centre until one is left: whoever took down prod |
 | `neon-volley-knockout.html` | [Try it](https://ahmedh00.github.io/name-pickers/neon-volley-knockout.html) | Inspired by 80s beach volleyball - last player standing wins as a Legend of the Beach |
 | `swashbuckle.html` | [Try it](https://ahmedh00.github.io/name-pickers/swashbuckle.html) | Inspired by 90s point-and-click pirate adventures - tech-insult sword duels in a knockout tournament, the last pirate standing runs standup |
+| `stand-up-battle.html` | [Try it](https://ahmedh00.github.io/name-pickers/stand-up-battle.html) | Inspired by 8-bit fighting games - robots brawl in 2D, 3D or a full-window boxing ring with special moves and wild events, last robot standing runs stand-up |
 
 
 ### Board & Arcade games
