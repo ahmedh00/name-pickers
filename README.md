@@ -62,6 +62,7 @@ Then just double-click any `.html` file, or open it via `File > Open` in your br
 | App | Live Demo | Description |
 |-----|-----------|-------------|
 | `reapers-draw.html` | [Try it](https://ahmedh00.github.io/name-pickers/reapers-draw.html) | Halloween themed game - grave that the reaper picks is the winner |
+| `naughty-list.html` | [Try it](https://ahmedh00.github.io/name-pickers/naughty-list.html) | 3D Christmas themed game - a magic star, a last snowman standing knockout or a downhill slalom race decides who gets the lump of coal |
 
 
 ### Other games
